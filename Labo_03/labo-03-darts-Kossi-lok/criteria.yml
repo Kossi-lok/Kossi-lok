@@ -1,0 +1,75 @@
+# Critères d'évaluation du travail pratique
+---
+details:
+  delivery:
+    $description: Le référentiel de projet est livré avant l'échéance
+    $points: [0, -10]    
+  binary:
+    $description: Exécutable binaire
+    all-tests-passed:
+      $description: Tous les tests fonctionnels ont passés avec succès.
+      $points: [0, 10]
+  build:
+    $description: Compilation du code
+    with-no-errors:
+      $description: Aucune erreur de compilation
+      $points: [0, -2]
+    with-no-warnings:
+      $description: Aucune alerte de compilation
+      $points: [0, -2]
+  code:
+    $description: Code source
+    minimalist:
+      $description: Le code est minimaliste et optimum
+      $points: [0, 2]
+    comments:
+      $description: Les commentaires sont utiles et expliquent pourquoi et non comment
+      $points: [0, 2]
+    consistency:
+      $description: Les conventions d'édition choisies sont cohérentes et harmonieuses dans tout le code
+      $points: [0, 1]
+    naming:
+      $description: Les conventions de nommage des variables sont appropriées
+      $points: [0, 2]
+    no-dead-code:
+      $description: Il n'y a pas de code mort, non exécuté ou inutile
+      $points: [0, 1]
+    effort-to-use-english:
+      $description: Un effort est mis sur l'utilisation de l'anglais
+      $points: [0, 1]
+    indentation:
+      consistency:
+        $description: L'indentation du code est cohérente
+        $points: [0, 2]
+  commit:
+    $description: Commits sous Git
+    segmentation:
+      $description: Les commits sont bien partagés en blocs fonctionnels
+      $points: [0, 1]
+    good-comments:
+      $description: Les commentaires de commit sont concis, précis et cohérents.
+      $points: [0, 1]
+  dart:
+    $description: Atteinte de l'objectif du travail pratique
+    first-part:
+      $description: La première partie est fonctionnelle et terminée, un commit intermédiaire existe.
+      $points: [0, 2]
+    second-part:
+      $description: La seconde partie est fonctionnelle et terminée, un commit existe
+      $points: [0, 2]
+  bonus:
+    $description: Bonus
+    super-bonus:
+      $description: L'étudiant a implémenté l'option -v affichant la version de son programme.
+    creativity:
+      $description: L'étudiant a apporté de la créativité au projet.
+      $bonus: [0, 1]
+    proactivity:
+      $description: L'étudiant a démontré une certaine proactivité en allant plus loin que le cahier des charges initial.
+      $bonus: [0, 1]
+    rigourous:
+      $description: L'étudiant s'est montré rigoureux avec la donnée, son travail et le résultat obtenu.
+      $bonus: [0, 1]
+    references:
+      $description: Des références sont faites sur les sources des données extérieures.
+      $bonus: [0, 1]
